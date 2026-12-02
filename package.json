@@ -1,0 +1,14 @@
+{
+  "name": "hilal-chat-2",
+  "version": "2.0.0",
+  "description": "Self-hosted prototype chat server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "ws": "^8.18.0",
+    "better-sqlite3": "^11.8.1"
+  }
+}
